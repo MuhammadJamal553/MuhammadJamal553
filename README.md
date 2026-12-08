@@ -1,4 +1,4 @@
-# Hi, I'm Jamal Khan 👋
+# Hi, I'm Muhammad Jamal Khan 👋
 
 ### Computer Science Graduate | Cloud Engineering | Python Automation | Agentic AI | Data Analytics
 
